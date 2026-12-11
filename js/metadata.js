@@ -1,11 +1,11 @@
 const data = {
     "url": "malik-sims-foundation-gary-indiana",
     "slug": "How a mother grieves",
-    "headline": "After her son’s murder, Indiana mother turns grief into advocacy ",
+    "headline": "How a mother grieves: Indiana social worker gives back after son’s murder",
     "title": "How a mother grieves",
     "pub_date": "Dec. 10, 2026",
     "bylines": {
-        "By": {
+        "Story and photos By": {
             "name": "Chloe Oden",
             "email": "chloden@iu.edu",
             "twitter": "chloeoden0",
@@ -22,7 +22,7 @@ const data = {
 }
 
 // bylines
-const byline_types = ["By", "Photos by", "Design and development by", "Graphics by"]
+const byline_types = ["Story and photos By", "Photos by", "Design and development by", "Graphics by"]
 let bylines_html = '';
 let bios_html = '';
 
